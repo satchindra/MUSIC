@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #10131a, #05070c);
+  height: 100vh;
+  color: #fff;
+}
+
+/* Layout */
+.app {
+  display: flex;
+  height: 100%;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  padding: 30px;
+  background: #06080f;
+  border-right: 1px solid #111;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #00f5ff;
+  margin-bottom: 40px;
+}
+
+.sidebar nav a {
+  display: block;
+  margin: 18px 0;
+  color: #aaa;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav .active {
+  color: #00f5ff;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 40px;
+  gap: 40px;
+}
+
+/* Player Card */
+.player-card {
+  background: linear-gradient(180deg, #0b0f1a, #05070c);
+  border-radius: 25px;
+  padding: 30px;
+  box-shadow: 0 0 40px rgba(0, 245, 255, 0.15);
+  text-align: center;
+}
+
+.album {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  margin: auto;
+  background: radial-gradient(circle, #7f00ff, #00f5ff);
+  box-shadow: 0 0 60px rgba(127, 0, 255, 0.6);
+  margin-bottom: 25px;
+}
+
+.player-card h3 {
+  font-size: 20px;
+}
+
+.player-card p {
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+/* Progress */
+.progress {
+  width: 100%;
+  height: 6px;
+  background: #111;
+  border-radius: 10px;
+  margin: 20px 0;
+  overflow: hidden;
+}
+
+.progress span {
+  display: block;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(90deg, #00f5ff, #7f00ff);
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.controls button {
+  background: none;
+  border: 1px solid #222;
+  color: #fff;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.controls .play {
+  background: #00f5ff;
+  color: #000;
+  border: none;
+}
+
+.controls button:hover {
+  transform: scale(1.1);
+}
+
+/* Queue */
+.queue {
+  background: #070a12;
+  border-radius: 25px;
+  padding: 30px;
+}
+
+.queue h4 {
+  margin-bottom: 20px;
+  color: #00f5ff;
+}
+
+.track {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  background: #0b0f1a;
+  transition: 0.3s;
+}
+
+.track.active {
+  box-shadow: 0 0 20px rgba(0, 245, 255, 0.3);
+}
+
+.track:hover {
+  background: #101625;
+}
+
+.track p {
+  font-size: 14px;
+}
+
+.track small {
+  color: #777;
+}

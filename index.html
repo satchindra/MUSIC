@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Neon Wave Player</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="logo">NEON<br>WAVE</h2>
+
+    <nav>
+      <a class="active">Dashboard</a>
+      <a>Discover</a>
+      <a>Library</a>
+      <a>Playlists</a>
+      <a>Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <!-- Now Playing -->
+    <section class="player-card">
+      <div class="album"></div>
+
+      <h3>Midnight Signal</h3>
+      <p>Neon Drift</p>
+
+      <!-- Progress -->
+      <div class="progress">
+        <span></span>
+      </div>
+
+      <!-- Controls -->
+      <div class="controls">
+        <button>⏮</button>
+        <button class="play">▶</button>
+        <button>⏭</button>
+      </div>
+    </section>
+
+    <!-- Queue -->
+    <section class="queue">
+      <h4>Up Next</h4>
+
+      <div class="track active">
+        <span>01</span>
+        <div>
+          <p>Midnight Signal</p>
+          <small>Neon Drift</small>
+        </div>
+        <span>3:47</span>
+      </div>
+
+      <div class="track">
+        <span>02</span>
+        <div>
+          <p>Dark Frequency</p>
+          <small>Void Echo</small>
+        </div>
+        <span>4:10</span>
+      </div>
+
+      <div class="track">
+        <span>03</span>
+        <div>
+          <p>Static Dreams</p>
+          <small>Night Pulse</small>
+        </div>
+        <span>3:22</span>
+      </div>
+    </section>
+
+  </main>
+
+</div>
+
+</body>
+</html>
+
